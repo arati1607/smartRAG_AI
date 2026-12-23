@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+streamlit
+requests
+langchain
+langchain_community
+langchain_ollama
+chromadb
+sentence-transformers
+SQLAlchemy
